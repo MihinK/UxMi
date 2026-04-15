@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# env (never commit secrets)
+.env*
+
+# build outputs
+dist/
+build/
+out/
+
+# Next.js
+.next/
+
+# Expo
+.expo/
+web-build/
+
+# TypeScript
+*.tsbuildinfo
+
+# OS/editor
+.DS_Store
+.vercel
+
