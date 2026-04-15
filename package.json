@@ -1,0 +1,19 @@
+{
+  "name": "uxmi",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @uxmi/api & npm run dev -w @uxmi/mobile",
+    "dev:api": "npm run dev -w @uxmi/api",
+    "dev:mobile": "npm run dev -w @uxmi/mobile",
+    "lint": "npm run lint -w @uxmi/api && npm run lint -w @uxmi/mobile",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": ""
+}
